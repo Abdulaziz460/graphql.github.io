@@ -2,3 +2,4 @@ packages:
   - "."
   - "scripts/sync-landing-schema"
   - "scripts/sync-calendar-events"
+trustLockfile: true
